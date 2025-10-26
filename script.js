@@ -67,11 +67,12 @@ const checkWinner=()=>{
                 if(pos1val===pos2val && pos2val===pos3val){
                     showWinner(pos1val);
                     disableboxes();
-                }            
-            }
+                 }            
+               }
             }
         };
     
 
 newgame.addEventListener("click",resetgame); 
 reset.addEventListener("click",resetgame);    
+
